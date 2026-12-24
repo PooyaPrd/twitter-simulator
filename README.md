@@ -38,7 +38,7 @@ The project follows the **Model-View-Controller (MVC)** architectural pattern:
 Prerequisites: JDK 25 (as configured in `pom.xml`).
 
 ```bash
-git clone https://github.com/PooyaPrd/Twitter_Simulator.git
+git clone https://github.com/PooyaPrd/twitter-simulator.git
 cd Twitter_Simulator
 ./mvnw clean javafx:run
 ```
